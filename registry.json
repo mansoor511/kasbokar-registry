@@ -1,5 +1,22 @@
 {
   "v": 1,
-  "updatedAt": "2026-12-26T02:13:08Z",
-  "devices": []
+  "updatedAt": "2026-12-26T02:38:37Z",
+  "devices": [
+    {
+      "id": "lic_8c29990d4bfad6b0",
+      "hwid": "KB1-7A7A7A7A-7B7B7B7B-7C7C7C7C-7D7D7D7D-7E7E7E7E",
+      "name": "TEST-REGISTRY-DELETE-ME",
+      "key": "KBL1.eyJ2IjoxLCJlZGl0aW9uIjoicHJvIiwibmFtZSI6IlRFU1QtUkVHSVNUUlktREVMRVRFLU1FIiwiaHdpZCI6IktCMS03QTdBN0E3QS03QjdCN0I3Qi03QzdDN0M3Qy03RDdEN0Q3RC03RTdFN0U3RSIsImlzc3VlZCI6IjIwMjYtMTItMjYiLCJkYXlzIjozMCwiZXhwIjoiMjAyNy0wMS0yNSIsInNlcmlhbCI6IktCLVJFRy1FMkUtTVkzVDhIRUsifQ.FSnQBXURF7FDsiKuyyUurourG5XIUXTtpGv_7zpTFyDtSp79jH-iPr-c-HFfMAK1JcBXenSkDRQ34P6llIZ6sMAAiUz52d2s5Wnb2rlOXJi-PvSEuWESTrkCwlLnMsFKwK_PweHXH15Hsn5AYkvh3Iv42kUwx77dKzOPgo9YETPTcWqBhs3qGRTS_gdJk_mAropN_baxrb-T7HnAChBkP3PZ-Y5K99G-Mu-tK-QJfGSIUWRwuKpyt9IAdTGS0jiOATKhSOYc5bNKcggteQqKTTHCHLJjC9QizHN3AB4ep6C_nY2NxR7QN1RMbz2oiEYYTdtTg7_gDECh15LJnZtGsw",
+      "serial": "KB-REG-E2E-MY3T8HEK",
+      "issued": "2026-12-26",
+      "exp": "2027-01-25",
+      "days": 30,
+      "lifetime": false,
+      "status": "active",
+      "source": "generator",
+      "createdAt": "2026-12-26T02:38:36.843Z",
+      "activatedAt": null,
+      "lastSeen": null
+    }
+  ]
 }
