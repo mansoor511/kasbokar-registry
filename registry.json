@@ -1,22 +1,5 @@
 {
   "v": 1,
-  "updatedAt": "2026-12-26T03:23:04Z",
-  "devices": [
-    {
-      "id": "lic_4b0e82a3f091b377",
-      "hwid": "KB1-1E83B61A-87F88F03-22B956FA-FED07974-5C9E74E8",
-      "name": "فروشگاه",
-      "key": "KBL1.eyJ2IjoxLCJlZGl0aW9uIjoicHJvIiwibmFtZSI6ItmB2LHZiNi02q_Yp9mHIiwiaHdpZCI6IktCMS0xRTgzQjYxQS04N0Y4OEYwMy0yMkI5NTZGQS1GRUQwNzk3NC01QzlFNzRFOCIsImlzc3VlZCI6IjIwMjYtMTItMTQiLCJkYXlzIjoxLCJleHAiOiIyMDI2LTEyLTE1Iiwic2VyaWFsIjoiS0ItOTQ3MkVGQjAifQ.FVE_Jp7PkqwcXGc2jl-mm8dw_u8Bin7UZ06emaJ6ZIuyg6sFLiMqr6in4i7UdgaBB46LtHnVf1LxaElJ1s9E_ynvAHIoHRr9bXj71n4iUPuaYeulL8lnKA8qoUvw8pKJNYM8rkJAq2xMFuTV5PAJhKgaaKnFhh7HNm2_CCXG4lqCj8prbf6Nli5EP4icWMKCF7OnKa2xpLqL70e3-HiiOzlYAOJWRxv6vH7XimLK1wp7eQWY_rgYWJ5y6CsraLojHP_LbXwdvtai2P1t70ZOh1lQwOAIQr1hqY1Y2Wsm9HDCLrmIdZVW382BeWQr_jNT-uHDKp7M1ySfrFZpULUw3g",
-      "serial": "KB-9472EFB0",
-      "issued": "2026-12-14",
-      "exp": "2026-12-15",
-      "days": 1,
-      "lifetime": false,
-      "status": "active",
-      "source": "generator",
-      "createdAt": "2026-12-26T03:19:06.007Z",
-      "activatedAt": null,
-      "lastSeen": null
-    }
-  ]
+  "updatedAt": "2026-12-26T03:23:10Z",
+  "devices": []
 }
