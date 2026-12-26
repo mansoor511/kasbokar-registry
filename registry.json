@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "updatedAt": "2026-12-26T03:29:48Z",
+  "updatedAt": "2026-12-26T03:31:21Z",
   "devices": [
     {
       "id": "lic_cb0eb76cbfb528c3",
@@ -12,7 +12,7 @@
       "exp": "2026-12-27",
       "days": 1,
       "lifetime": false,
-      "status": "active",
+      "status": "revoked",
       "source": "generator",
       "createdAt": "2026-12-26T03:29:40.369Z",
       "activatedAt": null,
