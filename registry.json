@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "updatedAt": "2026-12-26T07:49:51Z",
+  "updatedAt": "2026-12-26T18:49:48Z",
   "devices": [
     {
       "id": "lic_d68e01541c7929b2",
@@ -19,5 +19,20 @@
       "lastSeen": null
     }
   ],
-  "trials": []
+  "trials": [
+    {
+      "id": "trl_7ba5efc9d7fb2b80",
+      "hwid": "KB1-1E83B61A-87F88F03-22B956FA-F86565CE-5C9E74E8",
+      "name": "KasboKar trial",
+      "key": "KBT1.eyJ2IjoxLCJlZGl0aW9uIjoidHJpYWwiLCJuYW1lIjoiS2FzYm9LYXIgdHJpYWwiLCJod2lkIjoiS0IxLTFFODNCNjFBLTg3Rjg4RjAzLTIyQjk1NkZBLUY4NjU2NUNFLTVDOUU3NEU4Iiwic3RhcnRlZCI6MTc5NzAwMTQwNiwiZGF5cyI6MjAsInNlcmlhbCI6IktCVC1BQUY0NjgifQ.O0VaMqyeNj156H7GU-15mYS1udKesfFhhHuEtlkIdFjoqNzXGXml9tHefYPEr3wZgwCXl657ujOkknY5atAZoGLlMY1dpwqqvT8cmkwvMsVFQXr4Y0LvV7kjgvCPWlIhBSe-jgDDMVrmCTSNUhWzTzG6VUUoZwOJjrXMeFjdofMcQYTdYKVsiUQdHaMTm2BGvj1Yp41JrzApK8rbjuFxSpkwCFA8V1YR00JFaC0Z52XlJywZo-A-2qHZiCF3vud5-rBMs3e7c937ZCQJfWqcGNIjmM_f8ab0DhCwRDxlgI2pIsu-EFezqLFh4JdL7pKvZm7jOpXQET3Ye-Blu5tTQA",
+      "serial": "KBT-AAF468",
+      "started": 1797001406,
+      "days": 20,
+      "status": "active",
+      "source": "auto",
+      "createdAt": "2026-12-26T18:49:48.000Z",
+      "activatedAt": null,
+      "lastSeen": null
+    }
+  ]
 }
