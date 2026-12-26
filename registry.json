@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "updatedAt": "2026-12-26T03:19:07Z",
+  "updatedAt": "2026-12-26T03:19:12Z",
   "devices": [
     {
       "id": "lic_64518e8d4a4f5002",
@@ -31,6 +31,22 @@
       "status": "active",
       "source": "generator",
       "createdAt": "2026-12-26T03:19:06.007Z",
+      "activatedAt": null,
+      "lastSeen": null
+    },
+    {
+      "id": "lic_8dab23bf8a96386f",
+      "hwid": "KB1-1E83B61A-87F88F03-22B956FA-F86565CE-5C9E74E8",
+      "name": "عمده فروشی کمالی",
+      "key": "KBL1.eyJ2IjoxLCJlZGl0aW9uIjoicHJvIiwibmFtZSI6Iti52YXYr9mHINmB2LHZiNi024wg2qnZhdin2YTbjCIsImh3aWQiOiJLQjEtMUU4M0I2MUEtODdGODhGMDMtMjJCOTU2RkEtRjg2NTY1Q0UtNUM5RTc0RTgiLCJpc3N1ZWQiOiIyMDI2LTEyLTExIiwiZGF5cyI6MSwiZXhwIjoiMjAyNi0xMi0xMiIsInNlcmlhbCI6IktCLTYyRDkxNURFIn0.BduBvzfGoUikVJKt4jOXRI0GkpCqCTtDxwDe7kpQxYjspRA43QfIOOXtrc1boT-bON9LxeN6fW3ztVXWy0dLEpJKg_HTY9bTJuJUP4JCNsqZeh8XO3N09bZXonpcK6UJ2t5gCLdSHogbUdICsbjsszYLXKb75EzRbYCjkGncrbWaZxRcsi3tfceKhXE8HUdIzYpUT59tCU4krB-lLAM5rVYIcwgJTQGY0PrYg1klu_D9C14bk-ejfARUYcxHQd5wd8H-G4O_6HDcfT39L0CClHiLK_dVGD8PVO2YuWfHwL0QM5MHyQ-oZCeZCr_ONQ9Rc5gzsYwFWmuyzxnUTF2rPQ",
+      "serial": "KB-62D915DE",
+      "issued": "2026-12-11",
+      "exp": "2026-12-12",
+      "days": 1,
+      "lifetime": false,
+      "status": "active",
+      "source": "generator",
+      "createdAt": "2026-12-26T03:19:11.576Z",
       "activatedAt": null,
       "lastSeen": null
     }
