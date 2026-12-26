@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "updatedAt": "2026-12-26T18:50:54Z",
+  "updatedAt": "2026-12-26T19:23:35Z",
   "devices": [
     {
       "id": "lic_d68e01541c7929b2",
@@ -28,7 +28,7 @@
       "serial": "KBT-AAF468",
       "started": 1797001406,
       "days": 20,
-      "status": "revoked",
+      "status": "active",
       "source": "auto",
       "createdAt": "2026-12-26T18:49:48.000Z",
       "activatedAt": null,
