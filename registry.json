@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "updatedAt": "2026-12-26T18:49:48Z",
+  "updatedAt": "2026-12-26T18:49:52Z",
   "devices": [
     {
       "id": "lic_d68e01541c7929b2",
@@ -23,8 +23,8 @@
     {
       "id": "trl_7ba5efc9d7fb2b80",
       "hwid": "KB1-1E83B61A-87F88F03-22B956FA-F86565CE-5C9E74E8",
-      "name": "KasboKar trial",
-      "key": "KBT1.eyJ2IjoxLCJlZGl0aW9uIjoidHJpYWwiLCJuYW1lIjoiS2FzYm9LYXIgdHJpYWwiLCJod2lkIjoiS0IxLTFFODNCNjFBLTg3Rjg4RjAzLTIyQjk1NkZBLUY4NjU2NUNFLTVDOUU3NEU4Iiwic3RhcnRlZCI6MTc5NzAwMTQwNiwiZGF5cyI6MjAsInNlcmlhbCI6IktCVC1BQUY0NjgifQ.O0VaMqyeNj156H7GU-15mYS1udKesfFhhHuEtlkIdFjoqNzXGXml9tHefYPEr3wZgwCXl657ujOkknY5atAZoGLlMY1dpwqqvT8cmkwvMsVFQXr4Y0LvV7kjgvCPWlIhBSe-jgDDMVrmCTSNUhWzTzG6VUUoZwOJjrXMeFjdofMcQYTdYKVsiUQdHaMTm2BGvj1Yp41JrzApK8rbjuFxSpkwCFA8V1YR00JFaC0Z52XlJywZo-A-2qHZiCF3vud5-rBMs3e7c937ZCQJfWqcGNIjmM_f8ab0DhCwRDxlgI2pIsu-EFezqLFh4JdL7pKvZm7jOpXQET3Ye-Blu5tTQA",
+      "name": "موبایل فروشی کمالی",
+      "key": "KBT1.eyJ2IjoxLCJlZGl0aW9uIjoidHJpYWwiLCJuYW1lIjoi2YXZiNio2KfbjNmEINmB2LHZiNi024wg2qnZhdin2YTbjCIsImh3aWQiOiJLQjEtMUU4M0I2MUEtODdGODhGMDMtMjJCOTU2RkEtRjg2NTY1Q0UtNUM5RTc0RTgiLCJzdGFydGVkIjoxNzk3MDAxNDA2LCJkYXlzIjoyMCwic2VyaWFsIjoiS0JULUFBRjQ2OCJ9.QepCoVzSy9tsxXw4yJ8s7_I6bxzbmbLPndJ1QdBGVuXvijNGqLDQn1ASTAi5qNSMgTrfHLPRd3-PzhM_yo3klp7V-xYg5Pdi-AkmKP-Z2BvzAJKOlIJiyc4YSnfD2oOlK_uSAot0q4LszsrG75tWdnxSk9lTzQpef2Za5s1gn_fRDsqjfxZawkbZ4nPyR0ljrQWSH5GiBgTMfarwTgNcLKio19WCwVtAZmfuuvntfkLF3JtJpSVDj84gz9lKiBydNP62do0kiFX9c6XtiZIZAxWtGYtTj291Y07wvOr6HeJwPRmsgaBt523KAS9aG3vfKzxXv3IsNMphx62MFlFS-w",
       "serial": "KBT-AAF468",
       "started": 1797001406,
       "days": 20,
