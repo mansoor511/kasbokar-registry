@@ -1,5 +1,22 @@
 {
   "v": 1,
-  "updatedAt": "2026-12-26T03:32:22Z",
-  "devices": []
+  "updatedAt": "2026-12-26T03:43:21Z",
+  "devices": [
+    {
+      "id": "lic_11ee55a136d3102a",
+      "hwid": "KB1-1E83B61A-87F88F03-22B956FA-F86565CE-5C9E74E8",
+      "name": "موبایل فروشی کمالی",
+      "key": "KBL1.eyJ2IjoxLCJlZGl0aW9uIjoicHJvIiwibmFtZSI6ItmF2YjYqNin24zZhCDZgdix2YjYtNuMINqp2YXYp9mE24wiLCJod2lkIjoiS0IxLTFFODNCNjFBLTg3Rjg4RjAzLTIyQjk1NkZBLUY4NjU2NUNFLTVDOUU3NEU4IiwiaXNzdWVkIjoiMjAyNi0xMi0yNiIsImRheXMiOjEsImV4cCI6IjIwMjYtMTItMjciLCJzZXJpYWwiOiJLQi0xNDc4QTZBMiJ9.O8bnwoD3xEEvEXxdIP-7g0F56RP19jSi61a-OlEG2sk6OZKsC22ghKckhvvZ-Rz_XHkbkIu_F4qQrAMAbcgXIQntlHGQVtaO1RDVMA0FTpJa_HS7MBfZoZV09VgVKsXCfCr_ycWMzPXfz1if4ZZLSkctTOdMRMvSxeUbovaf4QzgA1H_5pjwAKdChQjhVbOF93YauLSawSEiXX-kaWya5o-7J1xJ-hz0zkAEm8OWbJBCLXkYdXVheD3013duHPHBUXOLH0mSmH0TmePJn_J_lKW4SXhOPNgUQ_wyR8R4MThNpLXOcG-HHVwBBOmxP5OPcIR4e-T3A00yb5dKPcdUUQ",
+      "serial": "KB-1478A6A2",
+      "issued": "2026-12-26",
+      "exp": "2026-12-27",
+      "days": 1,
+      "lifetime": false,
+      "status": "active",
+      "source": "generator",
+      "createdAt": "2026-12-26T03:43:19.413Z",
+      "activatedAt": null,
+      "lastSeen": null
+    }
+  ]
 }
