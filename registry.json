@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "updatedAt": "2026-12-30T02:21:03Z",
+  "updatedAt": "2026-12-30T02:23:52Z",
   "devices": [
     {
       "id": "lic_d68e01541c7929b2",
@@ -23,8 +23,8 @@
     {
       "id": "trl_7ba5efc9d7fb2b80",
       "hwid": "KB1-1E83B61A-87F88F03-22B956FA-F86565CE-5C9E74E8",
-      "name": "موبایل فروشی کمالی",
-      "key": "KBT1.eyJ2IjoxLCJlZGl0aW9uIjoidHJpYWwiLCJuYW1lIjoi2YXZiNio2KfbjNmEINmB2LHZiNi024wg2qnZhdin2YTbjCIsImh3aWQiOiJLQjEtMUU4M0I2MUEtODdGODhGMDMtMjJCOTU2RkEtRjg2NTY1Q0UtNUM5RTc0RTgiLCJzdGFydGVkIjoxNzk3MDAxNDA2LCJkYXlzIjoyMCwic2VyaWFsIjoiS0JULUFBRjQ2OCJ9.QepCoVzSy9tsxXw4yJ8s7_I6bxzbmbLPndJ1QdBGVuXvijNGqLDQn1ASTAi5qNSMgTrfHLPRd3-PzhM_yo3klp7V-xYg5Pdi-AkmKP-Z2BvzAJKOlIJiyc4YSnfD2oOlK_uSAot0q4LszsrG75tWdnxSk9lTzQpef2Za5s1gn_fRDsqjfxZawkbZ4nPyR0ljrQWSH5GiBgTMfarwTgNcLKio19WCwVtAZmfuuvntfkLF3JtJpSVDj84gz9lKiBydNP62do0kiFX9c6XtiZIZAxWtGYtTj291Y07wvOr6HeJwPRmsgaBt523KAS9aG3vfKzxXv3IsNMphx62MFlFS-w",
+      "name": "فروشگاه تمدن شهر",
+      "key": "KBT1.eyJ2IjoxLCJlZGl0aW9uIjoidHJpYWwiLCJuYW1lIjoi2YHYsdmI2LTar9in2Ycg2KrZhdiv2YYg2LTZh9ixIiwiaHdpZCI6IktCMS0xRTgzQjYxQS04N0Y4OEYwMy0yMkI5NTZGQS1GODY1NjVDRS01QzlFNzRFOCIsInN0YXJ0ZWQiOjE3OTcwMDE0MDYsImRheXMiOjIwLCJzZXJpYWwiOiJLQlQtQUFGNDY4In0.Iz7vjfkoGYScpUOxrhUl9u4mARF55T3cmafJGFiCaic5C6CAGkTFuqjFbxvzRD04YEBLQQOk1M7QkveD6TRjxM9vxiU1KtXnJApp4gy1TM29uVmB2XPtloj7JSqWENOrCX_ih0-LoHlqf0vhfAv2XwbvY5wwD9WqeQdZM3gv5UxCKVoRubxGbiO0h5XlOvog1fRDos158l2SWHf1e26Q9-RAY3mZQ6MCvJJl4DGQe9iQ6ydvFUu8EMM9UOCqXhMk3gt4s3HRKB-EnQbWq8PbrKXj9lRlVGtUTolz0HRNND_wGQZvg7zKCZxeFk2mFzopMu-CkqcN2DHFeTRjQdCMeA",
       "serial": "KBT-AAF468",
       "started": 1797001406,
       "days": 20,
