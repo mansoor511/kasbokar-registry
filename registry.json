@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "updatedAt": "2026-12-29T06:01:39Z",
+  "updatedAt": "2026-12-30T01:42:46Z",
   "devices": [
     {
       "id": "lic_d68e01541c7929b2",
@@ -23,8 +23,8 @@
     {
       "id": "trl_7ba5efc9d7fb2b80",
       "hwid": "KB1-1E83B61A-87F88F03-22B956FA-F86565CE-5C9E74E8",
-      "name": "فروشگاه عصر نوین",
-      "key": "KBT1.eyJ2IjoxLCJlZGl0aW9uIjoidHJpYWwiLCJuYW1lIjoi2YHYsdmI2LTar9in2Ycg2LnYtdixINmG2YjbjNmGIiwiaHdpZCI6IktCMS0xRTgzQjYxQS04N0Y4OEYwMy0yMkI5NTZGQS1GODY1NjVDRS01QzlFNzRFOCIsInN0YXJ0ZWQiOjE3OTcwMDE0MDYsImRheXMiOjIwLCJzZXJpYWwiOiJLQlQtQUFGNDY4In0.w9O_czqaw17X4fdYsQ8ALlaxPlBB7SP8Uy0yb9x-s9PcpXTx7PyCWH4jNDjUl1n8zjdz-14vOouHZ2uYIdrBIEAplG_nyIGB-K3ggXTYC3LKSghh-WShJ3ICCgZ6cNwtQZChZLWKncBIgRE28fVd2ahTvGiiBUXFJR8WY5A8lDitn9NrRESZQeJCNuQ36A6YMYl68rvK-DkQg5-d_u2tqDVa8MyHm2v3KmUudYiTZMMiUDNv9lOqHog0hAXKclS_6aTHgI4dZmBTQlaugOrDlvXRjRsL5upS8tfm-hM_7DAMKapGUWeqydgTiTj1yMAiKxvm0iNls9f9cR8hNArxqQ",
+      "name": "Expiry E2E Shop",
+      "key": "KBT1.eyJ2IjoxLCJlZGl0aW9uIjoidHJpYWwiLCJuYW1lIjoiRXhwaXJ5IEUyRSBTaG9wIiwiaHdpZCI6IktCMS0xRTgzQjYxQS04N0Y4OEYwMy0yMkI5NTZGQS1GODY1NjVDRS01QzlFNzRFOCIsInN0YXJ0ZWQiOjE3OTcwMDE0MDYsImRheXMiOjIwLCJzZXJpYWwiOiJLQlQtQUFGNDY4In0.XsCpCs4oawh3czPxv3OrgVmQoncthAlVwmoxnAylwbE2cgAA8lEPp3Bj-sLVyF5UqqsrGuzdAwJXLDpyXsTYcwg5-pNdZqB5PCJ5kNWPOqB6Fe-W6sy_tlxr6niRMBPZx47e37Gow4ffMwGk9LuZ55vjKJux8awMk2qB1G-q7gbQF8AUsA2A-bU4XAYh1KsCqJqz0MXpd6-RaYDsSvAAzd72xhqNUkPkwUJHrY9LevToQKy96yyUoA_VFh_KUeA5yI8MMzVGWg-LytQbpfCHzArlL6Vtm-NOVA_hqI-hiZCLcLof-JHKUvRNn-gvcgL9QnF1FTCu4k-atgfAL6lrgA",
       "serial": "KBT-AAF468",
       "started": 1797001406,
       "days": 20,
