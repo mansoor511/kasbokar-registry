@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "updatedAt": "2026-12-31T22:14:03Z",
+  "updatedAt": "2026-12-31T22:14:56Z",
   "devices": [
     {
       "id": "lic_d68e01541c7929b2",
@@ -15,6 +15,22 @@
       "status": "active",
       "source": "generator",
       "createdAt": "2026-12-26T07:24:26.743Z",
+      "activatedAt": null,
+      "lastSeen": null
+    },
+    {
+      "id": "lic_6b9bbe4bef7e8cbb",
+      "hwid": "KB1-1E83B61A-87F88F03-22B956FA-F86565CE-5C9E74E8",
+      "name": "Sarafi E2E Shop",
+      "key": "KBL1.eyJ2IjoxLCJlZGl0aW9uIjoicHJvIiwibmFtZSI6IlNhcmFmaSBFMkUgU2hvcCIsImh3aWQiOiJLQjEtMUU4M0I2MUEtODdGODhGMDMtMjJCOTU2RkEtRjg2NTY1Q0UtNUM5RTc0RTgiLCJpc3N1ZWQiOiIyMDI3LTAxLTAxIiwiZGF5cyI6MzAsImV4cCI6IjIwMjctMDEtMzEiLCJzZXJpYWwiOiJLQi00RTNFNzE2QSJ9.HTRG8WosiFEdoZ9c0U4tUtrenwP7xc3wd5u9BPVW3r1cKU8MuBpmkLydq_W9C_z3HKBbHUclGH6TKsi3dSBBmRf8uxbQsVOIVHt_2ZZj2tkXfIYRknmWrOYdLUPzaqJliO4P9fa3yRm-HXtiMIjxkzr87PHGAQg1zsTLpM0tKf19nB8MblU73PPu2JmJEXEFm7BmW_AMmLn9wPzEX-mvYZC9mRxErvi0-_MqJ2LRRAWfij1wQ8AngmoUEq1v_Sz1S_llB4YnYcvlXNsWvFO3HlbohtvlR0dGmn_7C3JEIkxGgcXthkuow9N10q7bbXwiJjuicgJ-AS1TSaTAVM2Hnw",
+      "serial": "KB-4E3E716A",
+      "issued": "2027-01-01",
+      "exp": "2027-01-31",
+      "days": 30,
+      "lifetime": false,
+      "status": "active",
+      "source": "generator",
+      "createdAt": "2026-12-31T22:14:51.401Z",
       "activatedAt": null,
       "lastSeen": null
     }
