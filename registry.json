@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "updatedAt": "2027-01-02T04:23:56Z",
+  "updatedAt": "2027-01-02T04:27:29Z",
   "devices": [
     {
       "id": "lic_d68e01541c7929b2",
@@ -39,8 +39,8 @@
     {
       "id": "trl_7ba5efc9d7fb2b80",
       "hwid": "KB1-1E83B61A-87F88F03-22B956FA-F86565CE-5C9E74E8",
-      "name": "موبایل فروشی کمالی",
-      "key": "KBT1.eyJ2IjoxLCJlZGl0aW9uIjoidHJpYWwiLCJuYW1lIjoi2YXZiNio2KfbjNmEINmB2LHZiNi024wg2qnZhdin2YTbjCIsImh3aWQiOiJLQjEtMUU4M0I2MUEtODdGODhGMDMtMjJCOTU2RkEtRjg2NTY1Q0UtNUM5RTc0RTgiLCJzdGFydGVkIjoxNzk3MDAxNDA2LCJkYXlzIjoyMCwic2VyaWFsIjoiS0JULUFBRjQ2OCJ9.QepCoVzSy9tsxXw4yJ8s7_I6bxzbmbLPndJ1QdBGVuXvijNGqLDQn1ASTAi5qNSMgTrfHLPRd3-PzhM_yo3klp7V-xYg5Pdi-AkmKP-Z2BvzAJKOlIJiyc4YSnfD2oOlK_uSAot0q4LszsrG75tWdnxSk9lTzQpef2Za5s1gn_fRDsqjfxZawkbZ4nPyR0ljrQWSH5GiBgTMfarwTgNcLKio19WCwVtAZmfuuvntfkLF3JtJpSVDj84gz9lKiBydNP62do0kiFX9c6XtiZIZAxWtGYtTj291Y07wvOr6HeJwPRmsgaBt523KAS9aG3vfKzxXv3IsNMphx62MFlFS-w",
+      "name": "Sarafi E2E Shop",
+      "key": "KBT1.eyJ2IjoxLCJlZGl0aW9uIjoidHJpYWwiLCJuYW1lIjoiU2FyYWZpIEUyRSBTaG9wIiwiaHdpZCI6IktCMS0xRTgzQjYxQS04N0Y4OEYwMy0yMkI5NTZGQS1GODY1NjVDRS01QzlFNzRFOCIsInN0YXJ0ZWQiOjE3OTcwMDE0MDYsImRheXMiOjIwLCJzZXJpYWwiOiJLQlQtQUFGNDY4In0.eQ4YL5XK-LBJMeZQFjksSoeI9MJUTouFFP49Sz-ngyzTAbYF-E5jKbeuG2zPEataRfS1IRTKyQ_0kuWiL7tzPLD1HzufbbArRkmJmeE4akpfBFzaQA8jwOvrMl_WoCDZkv8LwlMyxvS7ggBxheVz4ETDSkDmBalkDfnsrezY6dZwpXDWUfF2vvd6KWub5Rt9x0XPKjeTRT59H6ZLEqVl106e1SHDvTWqZqRsqSW1yx-ckZ3A0_zN51PAi8xA2u0uRadyOPPsQHFRKMwmY6459Fu91XabS3xOoQOUCQaBkG3mRPrx3XU8-IcBtf4AfrdGOeQ__Hxrw7qGeLhL-p8UCA",
       "serial": "KBT-AAF468",
       "started": 1797001406,
       "days": 20,
